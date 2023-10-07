@@ -1,3 +1,0 @@
-# Benutzerhandbuch
-
-## Inhaltsverzeichnis
